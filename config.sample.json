@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "name": "Cloudflare ICMP",
+      "type": "icmp",
+      "target": "1.1.1.1"
+    },
+    {
+      "name": "Local Docker Port",
+      "type": "tcp",
+      "target": "127.0.0.1",
+      "port": 8080
+    },
+    {
+      "name": "Home Assistant UI",
+      "type": "http",
+      "target": "http://homeassistant.local:8123"
+    },
+    {
+      "name": "NAS RAID Check",
+      "type": "raid",
+      "target": "192.168.1.10",
+      "user": "root"
+    }
+  ]
+}
